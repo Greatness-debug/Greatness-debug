@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sunday Aaron Bzigu
 
-<!--
-**Greatness-debug/Greatness-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering undergraduate at the Federal University of Technology, Akure (FUTA), Nigeria. I’m building practical CAD and mechanical design skills and exploring automotive engineering and robotics.
 
-Here are some ideas to get you started:
+[View my engineering portfolio](https://sunday-aaron-bzigu.curvedgourd65.chatgpt.site/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **Stepped Plate (Autodesk Inventor).** My first 3D part model, built as personal practice. It includes a stepped profile, a through-hole and rounded corners. [View the model and project notes](https://sunday-aaron-bzigu.curvedgourd65.chatgpt.site/#projects).
+
+## What I’m learning
+
+- Autodesk Inventor for part modelling and engineering drawings
+- MATLAB through university practicals
+- Python for engineering calculations and data analysis
+
+I’m interested in SIWES placements in Lagos or Abuja and remote engineering internships.
